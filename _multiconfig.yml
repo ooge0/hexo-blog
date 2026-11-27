@@ -91,6 +91,8 @@ deploy:
   repo: https://github.com/ooge0/hexo-blog.git
   branch: master
   token: $GITHUB_TOKEN
+favicon: /images/favicon.png
+apple_touch_icon: /images/favicon.png
 dark_mode:
   enable: true
   default: auto
@@ -122,7 +124,7 @@ navbar:
       icon: iconfont icon-user-fill
       name: About
 index:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
   slogan:
@@ -139,7 +141,7 @@ index:
     category: true
     tag: true
 post:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
   meta:
@@ -169,17 +171,17 @@ post:
   prev_next:
     enable: true
 archive:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
 category:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
   post_limit: 10
   order_by: '-length'
 tag:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
   tagcloud:
@@ -189,7 +191,7 @@ tag:
     start_color: '#718096'
     end_color: '#2b6cb0'
 page:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
 code:

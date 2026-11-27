@@ -4,6 +4,13 @@
 # This file overrides node_modules/hexo-theme-fluid/_config.yml
 #---------------------------
 
+# favicon-browser tab icon
+favicon: /images/favicon.png
+
+
+# iOS / Apple icon
+apple_touch_icon: /images/favicon.png
+
 # Dark mode toggle — auto follows OS preference, user can override
 dark_mode:
   enable: true
@@ -33,7 +40,7 @@ search:
 # Home page
 #---------------------------
 index:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
 
@@ -57,7 +64,7 @@ index:
 # Post page
 #---------------------------
 post:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
 
@@ -95,19 +102,19 @@ post:
 # Archive / Category / Tag pages
 #---------------------------
 archive:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
 
 category:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
   post_limit: 10
   order_by: "-length"
 
 tag:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
   tagcloud:
@@ -121,7 +128,7 @@ tag:
 # Custom pages (projects, start-here, about)
 #---------------------------
 page:
-  banner_img: /img/default.png
+  banner_img: /images/favicon.png
   banner_img_height: 20
   banner_mask_alpha: 0.3
 
