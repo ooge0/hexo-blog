@@ -1,5 +1,6 @@
 ---
-title: "🐱 Cat Tetris"
+title: "🐱 Cat tetris"
+description: "Play the cat tetris!"
 layout: page
 date: 2026-11-20
 comments: false
